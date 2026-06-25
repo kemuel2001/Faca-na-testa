@@ -1,0 +1,25 @@
+//
+//  page 4 Maça.swift
+//  Faca na testa
+//
+//  Created by Kemuel Joao dos Santos Alves on 10/04/26.
+//
+
+import SwiftUI
+
+struct page_4_Mac_a: View {
+    var body: some View {
+        VStack (spacing:40){ // 2
+            Image("")
+                .resizable()
+                .scaledToFit()
+                .frame(width: 400, height: 1000)
+                .rotationEffect(.degrees(-5))}
+    
+    
+    }
+}
+
+#Preview {
+    page_4_Mac_a()
+}
